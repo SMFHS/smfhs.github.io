@@ -37,6 +37,13 @@ h2{font-size:32px;margin:0 0 8px;letter-spacing:-.5px}
 .card p{margin:0 0 14px;color:var(--muted);font-size:15px}
 .price{margin-top:auto;font-weight:700;font-size:15px}
 .price small{color:var(--muted);font-weight:500}
+.svc{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:center;margin-bottom:34px}
+.svc img{width:100%;display:block;border-radius:14px;border:1px solid var(--line);box-shadow:0 6px 24px rgba(27,42,65,.08)}
+.svc.flip{grid-template-columns:1fr 1.5fr}
+.svc.flip>a{order:2}
+.svc h3{font-size:24px;margin:6px 0 10px}
+.svc p{color:var(--muted);font-size:16.5px;margin:0}
+@media(max-width:780px){.svc,.svc.flip{grid-template-columns:1fr;gap:16px}.svc.flip>a{order:0}}
 .project{display:grid;grid-template-columns:1.1fr 1fr;gap:34px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px}
 .project img.main{width:100%;border-radius:10px;border:1px solid var(--line)}
 .project h3{font-size:24px;margin:4px 0 10px}
@@ -75,12 +82,10 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:0 0 40px}
 
 <section id="services">
   <h2>Services</h2>
-  <p class="sec-sub">Fixed-price packages. Larger builds are quoted after a quick chat.</p>
-  <div class="grid">
-    <div class="card"><img src="cover-automation.png" alt="Custom n8n workflow automation"><div class="b"><h3>Custom n8n Workflow Automation</h3><p>Connect your tools and automate a repetitive process end to end, with validation, error handling, alerts and a handover doc.</p><div class="price">From $150 <small>· ~5 days</small></div></div></div>
-    <div class="card"><img src="cover-onboarding.png" alt="Employee onboarding and offboarding automation"><div class="b"><h3>Onboarding &amp; Offboarding Automation</h3><p>Joiners get access on day one, movers lose old access, leavers are fully removed, with every step logged for audits.</p><div class="price">From $400 <small>· ~2 weeks</small></div></div></div>
-    <div class="card"><img src="cover-iso.png" alt="ISO 27001 policy and compliance support"><div class="b"><h3>ISO 27001 Policy &amp; Compliance Support</h3><p>Policies, gap reviews against Annex A, risk registers and evidence checklists, written for how your company actually works.</p><div class="price">From $250 <small>· ~2 weeks</small></div></div></div>
-  </div>
+  <p class="sec-sub">Tell me the process, and I'll scope it after a quick chat.</p>
+  <div class="svc"><a href="cover-automation.png" target="_blank"><img src="cover-automation.png" alt="Custom n8n workflow automation"></a><div><div class="eyebrow">01 · Automation</div><h3>Custom n8n Workflow Automation</h3><p>Connect your tools and automate a repetitive process end to end, with validation, error handling, alerts and a handover doc so your team can run it without me.</p></div></div>
+  <div class="svc flip"><a href="cover-onboarding.png" target="_blank"><img src="cover-onboarding.png" alt="Employee onboarding and offboarding automation"></a><div><div class="eyebrow">02 · Identity &amp; access</div><h3>Onboarding &amp; Offboarding Automation</h3><p>Joiners get access on day one, movers lose old access, and leavers are fully removed, with every step logged for audits.</p></div></div>
+  <div class="svc"><a href="cover-iso.png" target="_blank"><img src="cover-iso.png" alt="ISO 27001 policy and compliance support"></a><div><div class="eyebrow">03 · Compliance</div><h3>ISO 27001 Policy &amp; Compliance Support</h3><p>Policies, gap reviews against Annex A, risk registers and evidence checklists, written for how your company actually works.</p></div></div>
 </section>
 
 <section id="work">
@@ -130,8 +135,8 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:0 0 40px}
   <h2>Have a process that needs automating?</h2>
   <p>Tell me what you're doing by hand today, and I'll tell you how I'd automate it.</p>
   <a class="btn primary" href="mailto:syedmuhammadfarjad2002@gmail.com">Email me</a>
-  <a class="btn ghost" href="CONTRA_PROFILE_URL" target="_blank">Hire me on Contra</a>
-  <a class="btn ghost" href="LINKEDIN_URL" target="_blank">LinkedIn</a>
+  <a class="btn ghost" href="https://contra.com/w/syed_muhammad_farjad" target="_blank">Hire me on Contra</a>
+  <a class="btn ghost" href="https://www.linkedin.com/in/syedmuhammadfarjad/" target="_blank">LinkedIn</a>
 </section>
 
 <footer>© 2026 Syed Muhammad Farjad · Sample work uses fictional companies and data.</footer>
