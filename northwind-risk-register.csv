@@ -1,0 +1,13 @@
+Risk ID,Asset,Asset owner,Threat,Vulnerability,C,I,A,Likelihood,Impact,Score,Rating,Treatment,Planned controls (Annex A),Residual score,Residual rating,Status,Target date,Notes
+R-01,Customer database (prod),Engineering Lead,Data breach via leaked credentials,Long-lived DB creds stored in CI variables,3,3,2,4,5,,,Mitigate,"8.24 secrets mgmt, 8.5 short-lived creds",10,,In progress,30-Apr-26,"Eng sprint 14, rotation script ready"
+R-02,Google Workspace,IT Security Lead,Account takeover via phishing,SMS MFA still allowed for 14 users,3,2,2,4,4,,,Mitigate,"5.17, 8.5 enforce app / security keys",8,,In progress,15-Apr-26,9 of 14 moved so far
+R-03,AWS account,Engineering Lead,Misconfig exposes S3 data publicly,No automated config checks,3,2,3,3,5,,,Mitigate,"8.9 config mgmt, 8.16 monitoring",10,,Open,31-May-26,Budget approval pending
+R-04,Employee laptops,IT,Theft or loss of device,6 laptops without disk encryption,3,1,2,3,4,,,Mitigate,"8.1 endpoint devices, 7.9 off-site assets",4,,Closed,28-Feb-26,"All encrypted, verified 02-Mar"
+R-05,Source code repos,Engineering Lead,Leaver keeps repo access,Repo accounts not tied to SSO,3,3,1,3,4,,,Mitigate,"5.16, 5.18 SSO + offboarding step",4,,Closed,15-Jan-26,
+R-06,Payroll / payments,Finance Manager,Invoice redirection fraud,No call-back check on bank detail changes,2,3,1,3,4,,,Mitigate,"5.14 info transfer, 6.3 awareness",8,,In progress,30-Apr-26,Finance drafting procedure
+R-07,Production platform,CTO,"Long outage, recovery fails",DR plan exists but never tested,1,2,3,2,5,,,Mitigate,"5.30 ICT continuity, 8.13 backup",5,,Open,30-Jun-26,DR test booked for June
+R-08,HR system,HR Manager,Unauthorised access to employee PII,One shared HR admin login,3,2,1,2,4,,,Mitigate,"5.15, 8.2 named admin accounts",4,,Open,31-May-26,
+R-09,Office Wi-Fi,Admin,Unknown device joins network,Single shared Wi-Fi password,2,1,2,3,2,,,Mitigate,"8.20 network security, 8.22 segregation",4,,Open,31-Jul-26,Guest VLAN first
+R-10,Payroll vendor (3rd party),Finance Manager,Vendor breach leaks salary data,No security review done on vendor,3,1,1,2,3,,,Transfer,"5.19, 5.20 contract security clauses",4,,Open,30-Jun-26,Renewal due June
+R-11,Marketing website,Sales Lead,Website defacement,CMS plugins not patched regularly,1,2,1,3,2,,,Accept,-,6,,Accepted,-,"CTO sign-off 12-Mar, no customer data"
+R-12,Paper HR files,HR Manager,Physical loss of records,Filing cabinet left unlocked,2,1,1,1,3,,,Accept,7.7 clear desk (existing),3,,Accepted,-,
