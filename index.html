@@ -90,8 +90,28 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:0 0 40px}
 
 <section id="work">
   <h2>Work</h2>
-  <p class="sec-sub">Samples built for a fictional company, so you can see the format and depth you'd get.</p>
+  <p class="sec-sub">A production system I built, and sample compliance deliverables using a fictional company.</p>
   <div class="project">
+    <div>
+      <a href="hr-backend.png" target="_blank"><img class="main" src="hr-backend.png" alt="HR operations backend architecture in n8n"></a>
+      <div class="thumbs" style="grid-template-columns:repeat(2,1fr)">
+        <a href="arch-lifecycle.png" target="_blank"><img src="arch-lifecycle.png" alt="Onboarding and offboarding architecture"></a>
+        <a href="arch-attendance.png" target="_blank"><img src="arch-attendance.png" alt="Attendance reconciliation architecture"></a>
+      </div>
+    </div>
+    <div>
+      <div class="eyebrow">n8n · Production system</div>
+      <h3>HR Operations Backend in n8n</h3>
+      <p style="color:var(--muted)">The entire n8n backend behind the HR operations of a company with 250+ employees, designed and built by me. HR and IT use it every day. Shown with generic names to protect confidentiality.</p>
+      <ul>
+        <li><b>Onboarding &amp; offboarding:</b> triggered by HRMS webhooks or from the internal HR app. HR can run onboarding step by step, schedule an offboarding, or trigger an immediate termination. HR and IT get their tasks in the required order; accounts with an API are deprovisioned automatically, and IT gets a checklist for the rest. VPN profiles and data are cleaned up on offboarding.</li>
+        <li><b>Attendance reconciliation:</b> schedules imported in one agreed template, matched against badge-in events from the office entry points and approved leave from the HRMS. Mismatches are flagged, and HR sees when each person should be in the office.</li>
+        <li><b>Reliability:</b> a fail-safe sync catches events whose webhook never arrived, and any failed step alerts HR and IT.</li>
+        <li><b>Record keeping &amp; security:</b> every onboarding and offboarding gets a ticket, the app keeps an audit log of every action, and the app sits on a private network with no inbound access, reached through a secure outbound-only tunnel.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="project" style="margin-top:26px">
     <div>
       <a href="work-iso-cover.png" target="_blank"><img class="main" src="work-iso-cover.png" alt="ISO 27001 sample deliverables"></a>
       <div class="thumbs">
@@ -112,7 +132,6 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:0 0 40px}
       <div class="files"><a href="northwind-access-control-policy.pdf" target="_blank">Policy (PDF) →</a><a href="northwind-gap-review.pdf" target="_blank">Gap review (PDF) →</a><a href="northwind-risk-register.csv">Risk register (CSV) →</a></div>
     </div>
   </div>
-  <div class="soon"><b>Coming soon:</b> Employee lifecycle automation in n8n (joiner/leaver flows with role-based access, audit logging and failure alerts).</div>
 </section>
 
 <section id="about">
@@ -120,7 +139,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:0 0 40px}
   <div class="about">
     <div>
       <p>I'm Farjad, an Associate Cybersecurity Analyst based in Pakistan. My day job sits where security meets operations: managing the access lifecycle, automating onboarding and offboarding, running endpoint security, and keeping evidence ready for ISO 27001 audits.</p>
-      <p>That's why my automations are built like security controls: least-privilege credentials, logging, retries and alerts, so nothing fails silently. And it's why my compliance documents read like they were written by someone who actually runs the controls.</p>
+      <p>That's why my automations are built like security controls: least-privilege credentials, logging, fail-safes and alerts, so nothing fails silently. And it's why my compliance documents read like they were written by someone who actually runs the controls.</p>
     </div>
     <div class="facts">
       <div><b>Focus</b>n8n &amp; Python automation, IAM, ISO 27001</div>
